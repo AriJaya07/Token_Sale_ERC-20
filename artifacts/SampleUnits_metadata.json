@@ -1,0 +1,57 @@
+{
+	"compiler": {
+		"version": "0.8.16+commit.07a7930e"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "startInDays",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/SampleUints.sol": "SampleUnits"
+		},
+		"evmVersion": "london",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/SampleUints.sol": {
+			"keccak256": "0x8221855cb94d3d2a927036c91bcd4ef93855dc6002565d50428e040db3a508bb",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://7f65372427d83cda78f85967b8a89b63cb0323226b2cf2f6171365883ea62eca",
+				"dweb:/ipfs/QmeaWX5xwz57VL9WHAr5meLqaTN84KTDQc3KPJDwzSPzYm"
+			]
+		}
+	},
+	"version": 1
+}

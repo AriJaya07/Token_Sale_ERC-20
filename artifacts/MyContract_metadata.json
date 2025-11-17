@@ -1,13 +1,24 @@
 {
 	"compiler": {
-		"version": "0.8.14+commit.80d49f37"
+		"version": "0.8.16+commit.07a7930e"
 	},
 	"language": "Solidity",
 	"output": {
 		"abi": [
 			{
 				"inputs": [],
-				"name": "myUint",
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"name": "balance",
 				"outputs": [
 					{
 						"internalType": "uint256",
@@ -21,12 +32,30 @@
 			{
 				"inputs": [
 					{
+						"internalType": "address",
+						"name": "_addr",
+						"type": "address"
+					}
+				],
+				"name": "someCrypticFunctionNameABC",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "to",
+						"type": "address"
+					},
+					{
 						"internalType": "uint256",
-						"name": "newUint",
+						"name": "amount",
 						"type": "uint256"
 					}
 				],
-				"name": "setMyUint",
+				"name": "transfer",
 				"outputs": [],
 				"stateMutability": "nonpayable",
 				"type": "function"
@@ -45,7 +74,7 @@
 	},
 	"settings": {
 		"compilationTarget": {
-			"contracts/SampleDebugging.sol": "MyContract"
+			"contracts/SampleVerification.sol": "MyContract"
 		},
 		"evmVersion": "london",
 		"libraries": {},
@@ -59,12 +88,12 @@
 		"remappings": []
 	},
 	"sources": {
-		"contracts/SampleDebugging.sol": {
-			"keccak256": "0xaced01b66924bbe5070d18b143202409d2aab6bef6b385d2fc53e287df88f63f",
+		"contracts/SampleVerification.sol": {
+			"keccak256": "0x11a2959b7b66cc54c6f1b4a40a20a10032ccc0ea11e6c90ab9bbef9312017022",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://dd11e0edadb681d1e3ea4be2effb5977aa73bf8d13d0afdc630fc1683d546cdc",
-				"dweb:/ipfs/QmaMTahArfzZemRSQh3dnVv4ovKacpTX7d9DFDdvZgn56x"
+				"bzz-raw://bd3f99ae3660068b4d13b75d63b560375a58efec461c8d81daa04f42ce79a464",
+				"dweb:/ipfs/QmPJdeqJWq28os4X6i542FW8ztUeLzYYJTDpHvPWXE5KfC"
 			]
 		}
 	},

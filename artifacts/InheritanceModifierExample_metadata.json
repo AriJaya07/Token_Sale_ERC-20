@@ -1,0 +1,117 @@
+{
+	"compiler": {
+		"version": "0.8.16+commit.07a7930e"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"inputs": [],
+				"name": "burnToken",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "createNewToken",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "purchaseToken",
+				"outputs": [],
+				"stateMutability": "payable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "_to",
+						"type": "address"
+					},
+					{
+						"internalType": "uint256",
+						"name": "_amount",
+						"type": "uint256"
+					}
+				],
+				"name": "sendToken",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"name": "tokenBalance",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/ExampleModifiers.sol": "InheritanceModifierExample"
+		},
+		"evmVersion": "london",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/ExampleModifiers.sol": {
+			"keccak256": "0x5335eef80c8cb84bee098f5d4dc35ba950145502185106b88f1e8ec1437e750c",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://c668511e2f8b620e9f418d1e0c1540440f1580d3a86f6b5124015f6d9115b368",
+				"dweb:/ipfs/QmbxwfGyFFmtqMs787HHvtbdhtXwwJ8r73Nkvu5DEpspmt"
+			]
+		},
+		"contracts/Ownable.sol": {
+			"keccak256": "0x1a3f6c9f02110cd912b570e13f401e7b410d7911bd543e0d737ac60b7710b483",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://393af7ef56cd68312a8bd31e8a3de32d83be99a45d936f575e188d57a96bd2ea",
+				"dweb:/ipfs/QmU1kaJWJf7LHEkkJMGSEJC21azomk6xWKVjYUsGZYVj3a"
+			]
+		}
+	},
+	"version": 1
+}

@@ -1,0 +1,57 @@
+{
+	"compiler": {
+		"version": "0.8.16+commit.07a7930e"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "destroySmartContract",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"stateMutability": "payable",
+				"type": "receive"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/SampleSelfDestruct.sol": "StartStopUpdateExample"
+		},
+		"evmVersion": "london",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/SampleSelfDestruct.sol": {
+			"keccak256": "0xf762c02285a8c8918d6594c4238c45d1385de41ac30b4ccdf43157b736464381",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://0f60d82f827a0f53db204938af7eade238b9521dcaef57b732011a0b854fb9a7",
+				"dweb:/ipfs/QmUsysXUqJarofG7E4qoRJWBcRY8wWqv69VQtzU9FdDb2f"
+			]
+		}
+	},
+	"version": 1
+}
